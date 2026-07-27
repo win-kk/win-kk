@@ -3,7 +3,7 @@
 Software Engineering student at CAMT, Chiang Mai University.
 Currently focused on backend development with Java, learning by building real coursework projects from the ground up.
 
-<!-- Portfolio: coming soon -->
+🔗 Portfolio: https://k-khant.github.io/my-portfolio/
 
 ## Currently Learning
 - Java fundamentals and OOP
@@ -26,3 +26,4 @@ Currently focused on backend development with Java, learning by building real co
 
 ## Contact
 - Email: kk.winkhant@gmail.com
+- Portfolio: https://k-khant.github.io/my-portfolio/
