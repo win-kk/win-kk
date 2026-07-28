@@ -41,7 +41,7 @@ Modern responsive architecture firm website featuring interactive animations, ac
 
 > HTML • CSS • JavaScript
 
-*(https://k-khant.github.io/kstudio-architecture-website/)*
+*(https://win-kk.github.io/kstudio-architecture-website/)*
 
 ---
 
