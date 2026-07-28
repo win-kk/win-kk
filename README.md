@@ -4,7 +4,7 @@ Software Engineering student at the College of Arts, Media and Technology (CAMT)
 
 I'm currently focused on backend development with Java and Spring Boot while strengthening my full-stack development skills by building practical projects.
 
-🌐 **Portfolio:** https://k-khant.github.io/my-portfolio/
+🌐 **Portfolio:** https://win-kk.github.io/my-portfolio/
 
 ---
 
@@ -72,4 +72,4 @@ A full-stack career platform that helps job seekers improve resumes, compare the
 
 📧 Email: **kk.winkhant@gmail.com**
 
-🌐 Portfolio: **https://k-khant.github.io/my-portfolio**
+🌐 Portfolio: **https://win-kk.github.io/my-portfolio**
