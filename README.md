@@ -1,4 +1,4 @@
-# Hi, I'm Win Khant Ko Ko 👋
+# Hi, I'm Win Khant Ko Ko 
 
 Software Engineering student at the College of Arts, Media and Technology (CAMT), Chiang Mai University.
 
