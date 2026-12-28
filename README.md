@@ -1,41 +1,83 @@
-# Hi, I'm Win Khant Ko Ko
+<!-- Profile README for https://github.com/win-kk -->
 
-Software Engineering student at the College of Arts, Media and Technology, Chiang Mai University. I build practical web applications and am particularly interested in backend engineering, full-stack development, and AI-powered products.
+<div align="center">
 
-[Portfolio](https://win-kk.github.io/my-portfolio/) · [Email](mailto:kk.winkhant@gmail.com)
+# Win Khant Ko Ko
 
-## Technical Skills
+### Software Engineering Student · Full-Stack Developer · AI Product Builder
 
-**Languages:** Java, JavaScript, TypeScript, Python, SQL, HTML, CSS
+Building useful software, learning by shipping, and turning ideas into working products.
 
-**Frameworks & Technologies:** React, Next.js, Spring Boot, FastAPI, PostgreSQL, SQLite
+[Portfolio](https://win-kk.github.io/my-portfolio/) · [GitHub](https://github.com/win-kk) · [Email](mailto:kk.winkhant@gmail.com)
 
-**Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Maven, Postman, Docker
+</div>
+
+---
+
+## About
+
+I'm a Software Engineering student at **Chiang Mai University** who enjoys building practical web applications and experimenting with product ideas.
+
+- Currently building full-stack applications and developer tools.
+- Interested in backend engineering, APIs, databases, and AI-powered products.
+- Enjoy taking projects from an idea to a working, testable product.
+- Based in Chiang Mai, Thailand.
+
+## Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frameworks & Tools**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ## Featured Projects
 
 ### [ClipFlow](https://github.com/win-kk/clipflow)
-A self-hosted video downloader with a web interface, metadata preview, download queue, progress tracking, cancellation, and download history.
+A self-hosted media downloader with metadata previews, a download queue, live progress, cancellation, and download history.
 
 **React · TypeScript · FastAPI · Python · SQLite · Docker**
 
-### [Nexfolio](https://github.com/win-kk/nexfolio)
-A career management platform centered on a reusable career profile, with tailored resumes, a digital resume, and a project portfolio planned. Currently in early development.
+### [SmartIntern](https://github.com/win-kk/smart-intern-your-career-pilot)
+An internship matching demo with a structured database, student and company workflows, and a Node.js/Express backend.
 
-**Next.js · TypeScript · Tailwind CSS · Supabase (planned)**
+**Node.js · Express · MySQL · HTML · CSS · JavaScript**
 
-### [K.Studio Architecture Website](https://win-kk.github.io/kstudio-architecture-website/)
-A responsive architecture firm website featuring interactive elements and a clean, modern interface.
+### [My Portfolio](https://win-kk.github.io/my-portfolio/)
+A personal space to present my background, skills, and projects.
 
 **HTML · CSS · JavaScript**
 
 ## Currently Exploring
 
-Backend development, REST API design, database systems, and building reliable full-stack applications.
+- Reliable backend systems and REST API design
+- Database design, authentication, and application security
+- AI-powered workflows and practical agent-based products
+- Shipping, testing, and improving real-world applications
 
 ---
 
-Feel free to explore my repositories or connect with me.
+<div align="center">
 
-**Email:** [kk.winkhant@gmail.com](mailto:kk.winkhant@gmail.com)  
-**Portfolio:** [win-kk.github.io/my-portfolio](https://win-kk.github.io/my-portfolio/)
+**Have an interesting project or idea? Let's connect.**
+
+[Portfolio](https://win-kk.github.io/my-portfolio/) · [Email](mailto:kk.winkhant@gmail.com)
+
+</div>
