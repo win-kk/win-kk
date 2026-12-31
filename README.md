@@ -31,6 +31,7 @@ I'm a Software Engineering student at **Chiang Mai University** who enjoys build
 
 Won First Prize as a member of **Team Kairos** for **Klerafi**, an AI-agent marketplace project built during the hackathon.
 
+- **Prize:** 1,500 USDT total team prize
 - **Award:** First Prize — Kleros: Build the AI Economy track
 - **Project:** Klerafi
 - **Team:** Kairos (4 members)
