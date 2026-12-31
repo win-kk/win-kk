@@ -23,6 +23,21 @@ I'm a Software Engineering student at **Chiang Mai University** who enjoys build
 - Enjoy taking projects from an idea to a working, testable product.
 - Based in Chiang Mai, Thailand.
 
+## 🏆 Achievements
+
+### 🥇 First Prize — Kleros: Build the AI Economy Track
+
+**ETHChiangmai & Longevity Hackathon 2026** · December 2026
+
+Won First Prize as a member of **Team Kairos** for **Klerafi**, an AI-agent marketplace project built during the hackathon.
+
+- **Award:** First Prize — Kleros: Build the AI Economy track
+- **Project:** Klerafi
+- **Team:** Kairos (4 members)
+- **Contribution:** Contributed code to the team's project; my individual commits are associated with my GitHub account.
+
+**Project links:** [GitHub Repository](https://github.com/ClaraScott21/ai-service-hub) · [Devfolio Submission](https://devfolio.co/projects/klerafi-d2c3)
+
 ## Tech Stack
 
 **Languages**
@@ -49,6 +64,13 @@ I'm a Software Engineering student at **Chiang Mai University** who enjoys build
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ## Featured Projects
+
+### [Klerafi](https://github.com/ClaraScott21/ai-service-hub) 🏆
+An autonomous marketplace for AI agents. Clients fund tasks with testnet USDC, specialist agents perform the work, and Kleros V2 can resolve disputes.
+
+**React · TypeScript · Solidity · Node.js · PostgreSQL · Kleros V2**
+
+[Devfolio Submission](https://devfolio.co/projects/klerafi-d2c3) · [Source Code](https://github.com/ClaraScott21/ai-service-hub)
 
 ### [ClipFlow](https://github.com/win-kk/clipflow)
 A self-hosted media downloader with metadata previews, a download queue, live progress, cancellation, and download history.
