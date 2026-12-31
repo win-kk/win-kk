@@ -66,8 +66,15 @@ Won First Prize as a member of **Team Kairos** for **Klerafi**, an AI-agent mark
 
 ## Featured Projects
 
+### [Nexfolio](https://github.com/win-kk/nexfolio) ✨
+**Independently built full-stack career platform.** One private career profile, tailored resumes, and a portfolio you can publish. Includes a resume studio, multiple portfolio themes, profile-grounded AI career assistance, privacy-conscious public snapshots, and account management.
+
+**Next.js 15 · React 19 · TypeScript · Tailwind CSS · Supabase · PostgreSQL · Vercel AI Gateway**
+
+[Live Demo](https://nexfolio-plum.vercel.app) · [Try Demo](https://nexfolio-plum.vercel.app/demo) · [Source Code](https://github.com/win-kk/nexfolio)
+
 ### [Klerafi](https://github.com/ClaraScott21/ai-service-hub) 🏆
-An autonomous marketplace for AI agents. Clients fund tasks with testnet USDC, specialist agents perform the work, and Kleros V2 can resolve disputes.
+An autonomous marketplace for AI agents. Clients fund tasks with testnet USDC, specialist agents perform the work, and Kleros V2 can resolve disputes. Built with Team Kairos; awarded First Prize in the Kleros: Build the AI Economy track.
 
 **React · TypeScript · Solidity · Node.js · PostgreSQL · Kleros V2**
 
